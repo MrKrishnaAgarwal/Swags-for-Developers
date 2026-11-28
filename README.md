@@ -39,8 +39,6 @@
 
 - [Appwrite](https://hacktoberfest.appwrite.io/): "Submit 4 or more pr's and get Limited edition Appwrite Hacktoberfest T-shirt, Sticker pack, Socks"
 
-- [Aviyel](https://aviyel.com/): Participants are requested to create technical content based on the theme of each week (listed on the website) and submit it within the deadline Swag Box and Badge.
-
 ## B
 
 ---
@@ -148,7 +146,7 @@
 
 ---
 
-- [RedwoodJS](https://redwoodjs.com/stickers) : Simply fill in your postal address and get free stickers!
+- [RedwoodJS](https://redwoodjs.com/stickers) : Simply fill in your postal address and get free stickers!(Currently Unavailable)
 
 - [Rust](https://www.rust-lang.org/) : Submit a PR to solve one or more issues in [Rust GitHub repository](https://github.com/rust-lang/rust). If your Pull Request (PR) to Rust is accepted, you are eligible to receive the very special Contributor T-shirt.
 
